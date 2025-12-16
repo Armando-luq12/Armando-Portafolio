@@ -1,0 +1,123 @@
+{
+  "hero": {
+    "imgUrl": "/images/transparencia.png",
+    "name": "Armando Luqueño",
+    "heading": "Hola! Soy Jose Armando",
+    "typingText": ["Soy desarrollador de software", 1500, "Soy desarrollador  web", 1500],
+    "description": "",
+    "btnText": "Contactame",
+    "btnUrl": "contactus"
+  },
+
+  "socialBtns": [
+    {
+      "icon": "mdi:github",
+      "iconBgClass": "github",
+      "href": "https://github.com/Armando-luq12"
+    },
+    {
+      "icon": "mdi:linkedin",
+      "iconBgClass": "linkedin",
+      "href": "https://www.linkedin.com/in/jose-armando-perez-luque%C3%B1o-9b346532b/"
+    }
+  ],
+
+  "brands": [
+    { "src": "/images/laravel.png", "alt": "Laravel" },
+    { "src": "/images/react.png", "alt": "React" },
+    { "src": "/images/bootstrapt.png", "alt": "Bootstrap" },
+    { "src": "/images/mysql.png", "alt": "MySQL" },
+    { "src": "/images/github.png", "alt": "GitHub" },
+    { "src": "/images/bootstrapt.png", "alt": "Bootstrap" },
+    { "src": "/images/laravel.png", "alt": "Laravel" },
+    { "src": "/images/mysql.png", "alt": "MySQL" }
+  ],
+
+  "about": {
+    "imgSrc": "/images/ar2.png",
+    "miniTitle": "Sobre mi",
+    "title": "DISPONIBLE PARA CREAR <span class='highlight'>SITIOS</span>  <span class='highlight'> Y APLICACIONES </span> WEB.",
+    "description": "Desarrollador web con experiencia en tecnologias frontend y backend, enfocado en crear soluciones funcionales, eficientes y con una estructura solida. Domino HTML, CSS. JavaScript, PHP, y Python, ademas de contar con conocimientos en C y C++ que complementan mi comprension de la logica y la estructura de software.",
+    "funfacts": [
+      { "title": "Proyectos", "number": 2 },
+      { "title": "Cursos", "number": 8 },
+      { "title": "Tecnologias que mas domino ", "number": 5 }
+    ],
+    "btnText": "Hablame",
+    "btnUrl": "contactus"
+  },
+
+  "projects": {
+    "sectionHeading": {
+      "miniTitle": "MI TRABAJO",
+      "title": "PROYECTO RECIENTE"
+    },
+    "allProjects": [
+      {
+        "thumbUrl": "/images/laravel.png",
+        "title": "Sistema de Reservaciones Médicas",
+        "subTitle": "Laravel · MySQL · Bootstrap",
+        "details": {
+          "title": "Sistema de Reservaciones Médicas",
+          "description": "Aplicación web desarrollada con Laravel para la gestión completa de citas médicas. Incluye panel administrativo, registro de médicos, pacientes, horarios disponibles y módulo de autenticación con roles.<br><br>Optimizada para clínicas pequeñas que buscan digitalizar el proceso de reservación de manera fácil y rápida.",
+          "type": "Web App",
+          "langages": "Laravel, PHP, MySQL, Blade, Bootstrap",
+          "platform": "Web",
+          "country": "México",
+          "url": "http://127.0.0.1:8000"
+        }
+      }
+    ]
+  },
+
+  "testimonial": {
+    "sectionHeading": {
+      "miniTitle": "Habilidades",
+      "title": "Lo que puedo aportar"
+    },
+    "allTestimonial": [
+      {
+        "avatarImg": "/images/avatar.jpg",
+        "avatarName": "Desarrollo de Sistemas Web",
+        "avatarCompany": "",
+        "reviewText": "Creación de sistemas completos como plataformas de reservaciones, paneles administrativos y aplicaciones web personalizadas utilizando Laravel, PHP y MySQL."
+      },
+      {
+        "avatarImg": "/images/avatar.jpg",
+        "avatarName": "Diseño de Interfaces Responsivas",
+        "avatarCompany": "",
+        "reviewText": "Diseños limpios y adaptados a cualquier dispositivo usando Bootstrap, TailwindCSS y React para asegurar una experiencia fluida."
+      },
+      {
+        "avatarImg": "/images/avatar.jpg",
+        "avatarName": "Integración con Bases de Datos",
+        "avatarCompany": "",
+        "reviewText": "Estructura y administración de bases de datos MySQL, relaciones, consultas optimizadas y seguridad de datos."
+      },
+      {
+        "avatarImg": "/images/avatar.jpg",
+        "avatarName": "Desarrollo de APIs",
+        "avatarCompany": "",
+        "reviewText": "Creación de APIs REST para conectar aplicaciones, manejar autenticación y estructurar servicios escalables."
+      },
+      {
+        "avatarImg": "/images/avatar.jpg",
+        "avatarName": "Mantenimiento y Optimización",
+        "avatarCompany": "",
+        "reviewText": "Mejora de rendimiento, corrección de errores, actualización de versiones y optimización del código existente."
+      }
+    ]
+  },
+
+  "contact": {
+    "sectionHeading": {
+      "title": "Contacto",
+      "subTitle": "Estoy en búsqueda de una oportunidad profesional donde pueda integrarme a un equipo de desarrollo, aplicar mis conocimientos y seguir creciendo como desarrollador web."
+    },
+    "contactImg": "/images/contacto.png",
+    "contactInfo": [
+      { "title": "Correo electronico", "email": "japl82997@gmail.com" },
+      { "title": "Telefono", "tel": "+52 2271070230" }
+    ]
+  }
+}
